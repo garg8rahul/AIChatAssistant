@@ -297,6 +297,7 @@ Error handling
 UI state management
 Secure API configuration
 Git / GitHub workflow
+
 👨‍💻 Author
 
 Rahul Garg
@@ -306,3 +307,25 @@ Senior Android Developer
 Technologies
 
 Kotlin · Jetpack Compose · MVVM · Clean Architecture · Coroutines · Flow · Hilt · Retrofit · Room · AI
+
+⭐ If you find this project useful
+
+Feel free to explore the code and use it as a reference for modern Android development.
+
+
+### One important correction
+
+Your current README says:
+
+```properties
+GEMINI_API_KEY=YOUR_API_KEY
+
+but the project communicates with OpenRouter.
+
+If the actual key you're using is an OpenRouter API key, I strongly recommend changing the naming everywhere to:
+
+OPENROUTER_API_KEY
+
+and:
+
+BuildConfig.OPENROUTER_API_KEY
